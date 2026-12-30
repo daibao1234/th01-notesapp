@@ -99,13 +99,13 @@ Sau đó sử dụng Expo Go hoặc trình duyệt để chạy ứng dụng the
 
 | STT | Nội dung kiểm thử | Kết quả |
 |---|---|---|
-| 1 | Mở ứng dụng và hiển thị danh sách | Ghi nhận kết quả thực tế |
-| 2 | Tạo ghi chú mới | Ghi nhận kết quả thực tế |
-| 3 | Chọn ghi chú để xem chi tiết | Ghi nhận kết quả thực tế |
-| 4 | Chỉnh sửa tiêu đề và nội dung | Ghi nhận kết quả thực tế |
-| 5 | Xóa ghi chú và xác nhận | Ghi nhận kết quả thực tế |
-| 6 | Tìm kiếm ghi chú | Ghi nhận kết quả thực tế |
-| 7 | Đánh dấu và lọc yêu thích | Ghi nhận kết quả thực tế |
+| 1 | Mở ứng dụng và hiển thị danh sách | đã kiểm thử |
+| 2 | Tạo ghi chú mới | đã kiểm thử |
+| 3 | Chọn ghi chú để xem chi tiết | đã kiểm thử |
+| 4 | Chỉnh sửa tiêu đề và nội dung | đã kiểm thử |
+| 5 | Xóa ghi chú và xác nhận | đã kiểm thử |
+| 6 | Tìm kiếm ghi chú | đã kiểm thử |
+| 7 | Đánh dấu và lọc yêu thích | chưa kiểm thử |
 
 ### 6.2. Kiểm tra giao diện
 
