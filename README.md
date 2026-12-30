@@ -71,7 +71,7 @@ TH01-MyNotes/
 
 **Link Expo Snack:**
 
-[THAY LINK EXPO SNACK TẠI ĐÂY]
+https://snack.expo.dev/@dai2121/th01-notes
 
 ### 5.2. Chạy trên máy tính
 
@@ -150,11 +150,3 @@ Qua đó, hiểu rõ hơn cách tổ chức component tái sử dụng, điều 
 ## 9. Kết luận
 
 Bài thực hành TH01 giúp củng cố kiến thức về React Native, cách xây dựng component tái sử dụng và tổ chức điều hướng giữa nhiều màn hình. Ứng dụng My Notes đáp ứng các chức năng quản lý ghi chú cơ bản theo yêu cầu bài thực hành.
-
-## 10. Thông tin mã nguồn
-
-- Tên bài: TH01 – Giao diện ứng dụng ghi chú đa màn hình.
-- Tên ứng dụng: My Notes.
-- Nền tảng: React Native / Expo.
-- GitHub Repository: [DÁN LINK GITHUB TẠI ĐÂY]
-- Expo Snack: [DÁN LINK EXPO SNACK TẠI ĐÂY]
